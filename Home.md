@@ -8,4 +8,10 @@ It is still, however, programmed with some semblance of real world utility in mi
 
 ### Current functions:
 [Ancillary Registrator](https://github.com/AdvancedAssistiveTech/Orion/wiki/Ancillary-Registrator#ancillary-registrator)
+***
+
+### Installation help: 
+For Orion to work, you should have Eclipse installed, along with the latest Java **SE** JDK
+
+To get Orion up and running, all you need to do is download the newest zip file of Orion, extract it, and then copy and paste the file into your Eclipse workspace folder. After that, press F11 and Eclipse will handle the rest for you. Use Orion by using the small box at the bottom. You can drag this up to be larger if you so wish.
 
