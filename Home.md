@@ -8,6 +8,8 @@ It is still, however, programmed with some semblance of real world utility in mi
 
 ### Current functions:
 [Ancillary Registrator](https://github.com/AdvancedAssistiveTech/Orion/wiki/Ancillary-Registrator#ancillary-registrator)
+
+[Resaver](https://github.com/AdvancedAssistiveTech/Orion/wiki/Resaver)
 ***
 
 ### Installation help: 
